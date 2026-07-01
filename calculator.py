@@ -7,14 +7,14 @@ print("4.a/b")
 print("5.a%b")
 choice=int(input("enter your choice"))
 if choice==1:
-    print("sum is",a+b)
+    print("result =",a+b)
 elif choice==2:
-    print("sub is",a-b)
+    print("result =",a-b)
 elif choice==3:
-    print("multiple is",a*b)
+    print("result =",a*b)
 elif choice==4:
-    print("division is",a/b)
+    print("result =",a/b)
 elif choice==5:
-    print("mud is",a%b)
+    print("result =",a%b)
 else:
     print("invalid choice")
